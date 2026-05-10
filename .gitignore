@@ -6,7 +6,6 @@
 
 # Python sources (root and subdirectories)
 !*.py
-!**/*.py
 
 # Dependencies
 !requirements.txt
