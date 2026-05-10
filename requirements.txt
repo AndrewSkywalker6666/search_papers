@@ -1,0 +1,4 @@
+arxiv>=2.1.0
+scholarly>=1.7.11
+pandas>=2.0.0
+matplotlib>=3.7.0

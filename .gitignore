@@ -1,0 +1,15 @@
+# Ignore everything except *.py and requirements.txt (and this file)
+*
+
+# Un-ignore directories so Git can descend and apply rules below
+!**/
+
+# Python sources (root and subdirectories)
+!*.py
+!**/*.py
+
+# Dependencies
+!requirements.txt
+
+# Keep ignore rules under version control
+!.gitignore
